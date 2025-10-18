@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Sqrcz/Sqrcz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<pre>
+┌──────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│                      Tomek Naorniakowski / Sqrcz                         │
+│                                                                          │
+│                                                                          │
+│                Fullstack developer with a frontend heart                 │
+│             Improving user experiences for more than a decade            │
+│                                                                          │
+│                                                                          │
+│             GitHub:  <a href="https://github.com/sqrcz">https://github.com/sqrcz</a>                            │
+│           LinkedIn:  <a href="https://www.linkedin.com/in/naorniakowski">https://www.linkedin.com/in/naorniakowski</a>           │
+│                Web:  <a href="https://tomek.naorniakowski.pl">https://tomek.naorniakowski.pl</a>                      │
+│                                                                          │
+│                 Vue.js, TypeScript, Laravel and more...                  │
+│                                                                          │
+│  Always open for new opportunities! Feel free to connect or reach out.   │
+└──────────────────────────────────────────────────────────────────────────┘
+</pre>
+</div>
